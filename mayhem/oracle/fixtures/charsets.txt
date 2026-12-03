@@ -1,0 +1,6 @@
+cp1251.txt windows-1251
+eucjp.txt EUC-JP
+gb2312.txt gb18030
+koi8r.txt KOI8-R
+sjis.txt Shift_JIS
+utf8.txt UTF-8
