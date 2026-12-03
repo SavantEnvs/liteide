@@ -1,0 +1,1 @@
+name="var1",numchild="2",value="{...}",type="struct s",children=[child={name="var1.a",exp="a",numchild="0",value="0x10",type="int"}]

@@ -1,0 +1,11 @@
+project: savantenvs/liteide
+target: gdbmi
+
+cmds:
+  - cmd: /mayhem/fuzz_gdbmi
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gdbmi/testsuite
